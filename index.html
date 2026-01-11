@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>高中教材使用反馈问卷</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* 内置基础样式 */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Microsoft YaHei', sans-serif; background: #f5f7fa; padding: 20px; }
+        .container { max-width: 800px; margin: 0 auto; background: white; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.1); overflow: hidden; }
+        .header { background: #1890ff; color: white; padding: 30px; text-align: center; }
+        .header h1 { margin-bottom: 10px; }
+        .form-section { padding: 25px; border-bottom: 1px solid #eee; }
+        .form-group { margin: 15px 0; }
+        label { display: block; margin-bottom: 8px; font-weight: bold; }
+        input, select, textarea { width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 5px; margin-top: 5px; }
+        .btn { background: #1890ff; color: white; padding: 12px 30px; border: none; border-radius: 5px; cursor: pointer; }
+        .btn:hover { background: #096dd9; }
+        .footer { text-align: center; padding: 20px; color: #666; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>高中教材使用反馈问卷</h1>
+            <p>感谢您参与本次教学反馈调研</p>
+        </div>
+
+        <form>
+            <div class="form-section">
+                <h2>基本信息</h2>
+                <div class="form-group">
+                    <label>教师姓名 *</label>
+                    <input type="text" required>
+                </div>
+                <div class="form-group">
+                    <label>带课年级 *</label>
+                    <select required>
+                        <option value="">请选择</option>
+                        <option>高一</option>
+                        <option>高二</option>
+                        <option>高三</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>班型 *</label>
+                    <select required>
+                        <option value="">请选择</option>
+                        <option>极趣</option>
+                        <option>极思</option>
+                        <option>极智</option>
+                        <option>极客</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>上课日期 *</label>
+                    <input type="date" required>
+                </div>
+                <div class="form-group">
+                    <label>讲次标题 *</label>
+                    <input type="text" required placeholder="例：二次函数专题">
+                </div>
+            </div>
+
+            <div class="form-section">
+                <h2>其他反馈</h2>
+                <div class="form-group">
+                    <label>本讲能否一次课讲完？ *</label>
+                    <div>
+                        <label><input type="radio" name="finish" value="能" required> 能</label>
+                        <label style="margin-left: 20px;"><input type="radio" name="finish" value="否" required> 否</label>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>其他建议</label>
+                    <textarea rows="4" placeholder="请输入您的宝贵建议..."></textarea>
+                </div>
+            </div>
+
+            <div style="padding: 25px; text-align: center;">
+                <button type="submit" class="btn">提交反馈</button>
+            </div>
+        </form>
+
+        <div class="footer">
+            <p>© 2023 高中教材反馈系统 | 数据仅用于教学改进</p>
+        </div>
+    </div>
+
+    <script>
+        document.querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('提交成功！感谢您的反馈。\n\n提示：这是在线演示页面。如需保存数据，请运行本地服务器。');
+            this.reset();
+        });
+    </script>
+</body>
+</html>
